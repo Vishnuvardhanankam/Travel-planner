@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Meal Planner</title>
+    <link rel="stylesheet" href="food.css">
+</head>
+<body>
+
+<div class="app">
+
+    <header>
+        <h1>Trip Full-Day Meal Selection</h1>
+        <p>Select meals for your travel group — Powered by HTML + CSS Only</p>
+    </header>
+
+    <!-- Radio Filters -->
+    <div class="filters-section">
+        <input type="radio" name="meal" id="all" checked>
+        <input type="radio" name="meal" id="breakfast">
+        <input type="radio" name="meal" id="lunch">
+        <input type="radio" name="meal" id="dinner">
+        <input type="radio" name="meal" id="snacks">
+        <input type="radio" name="meal" id="drinks">
+
+        <div class="filters">
+            <label for="all">All</label>
+            <label for="breakfast">🍳 Breakfast</label>
+            <label for="lunch">🍛 Lunch</label>
+            <label for="dinner">🍽 Dinner</label>
+            <label for="snacks">🍿 Snacks</label>
+            <label for="drinks">🥤 Drinks</label>
+        </div>
+
+        <!-- Cards -->
+        <section class="cards">
+
+            <!-- Breakfast Items -->
+            <article class="card" data-cat="breakfast">
+                <div class="thumb">🥪</div>
+                <h3>Sandwich Breakfast Combo</h3>
+                <p>Bread, veggies, chutney + fruit.</p>
+            </article>
+
+            <article class="card" data-cat="breakfast">
+                <div class="thumb">🍛</div>
+                <h3>Puri + Curry</h3>
+                <p>Hot puri with aloo or chana curry.</p>
+            </article>
+
+            <article class="card" data-cat="breakfast">
+                <div class="thumb">🥣</div>
+                <h3>Upma</h3>
+                <p>Light & easy for morning travel.</p>
+            </article>
+
+
+            <!-- Lunch Items -->
+            <article class="card" data-cat="lunch">
+                <div class="thumb">🍚</div>
+                <h3>Veg Fried Rice</h3>
+                <p>Served with manchuria.</p>
+            </article>
+
+            <article class="card" data-cat="lunch">
+                <div class="thumb">🍛</div>
+                <h3>Full Veg Meals</h3>
+                <p>Rice, curry, dal, curd, papad, sweet.</p>
+            </article>
+
+            <article class="card" data-cat="lunch">
+                <div class="thumb">🍗</div>
+                <h3>Chicken Biryani</h3>
+                <p>Hyderabadi style with raita.</p>
+            </article>
+
+
+            <!-- Dinner Items -->
+            <article class="card" data-cat="dinner">
+                <div class="thumb">🍜</div>
+                <h3>Noodles</h3>
+                <p>Veg/egg/chicken options available.</p>
+            </article>
+
+            <article class="card" data-cat="dinner">
+                <div class="thumb">🍱</div>
+                <h3>Chapati + Curry</h3>
+                <p>Simple and easy for night.</p>
+            </article>
+
+            <article class="card" data-cat="dinner">
+                <div class="thumb">🍛</div>
+                <h3>Pulao</h3>
+                <p>Mild spice & travel-friendly.</p>
+            </article>
+
+
+            <!-- Snacks -->
+            <article class="card" data-cat="snacks">
+                <div class="thumb">🍿</div>
+                <h3>Popcorn Pack</h3>
+                <p>Light and easy to carry.</p>
+            </article>
+
+            <article class="card" data-cat="snacks">
+                <div class="thumb">🍪</div>
+                <h3>Cookies</h3>
+                <p>Energy-boost snack.</p>
+            </article>
+
+            <article class="card" data-cat="snacks">
+                <div class="thumb">🍟</div>
+                <h3>French Fries</h3>
+                <p>Hot snacks option.</p>
+            </article>
+
+
+            <!-- Drinks -->
+            <article class="card" data-cat="drinks">
+                <div class="thumb">🥤</div>
+                <h3>Soft Drinks</h3>
+                <p>Coke, Pepsi, Sprite, etc.</p>
+            </article>
+
+            <article class="card" data-cat="drinks">
+                <div class="thumb">🧃</div>
+                <h3>Juice Pack</h3>
+                <p>Mango, orange, apple.</p>
+            </article>
+
+            <article class="card" data-cat="drinks">
+                <div class="thumb">💧</div>
+                <h3>Water Bottle</h3>
+                <p>Essential for every trip.</p>
+            </article>
+
+        </section>
+    </div>
+
+</div>
+
+</body>
+</html>
